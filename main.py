@@ -4,8 +4,11 @@
 Writes one short text to /output/entry.txt. The program is fully
 self-contained and deterministic: no randomness, no network, no
 environment variables, and no files read from outside this repository.
-The text string is written directly in this file, so every run produces
+The entry text is written directly in this file, so every run produces
 byte-identical output.
+
+The entry itself is a single quiet paragraph: rain just stopped, the
+street suddenly louder in the quiet, and nothing left to decide.
 """
 
 import os
